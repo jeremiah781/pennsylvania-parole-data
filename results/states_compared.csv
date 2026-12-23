@@ -1,0 +1,5 @@
+when,pa_date,mi_date,pa_total,pa_resentenced,pa_released,mi_total,mi_resentenced,mi_released,pa_pct_resentenced,mi_pct_resentenced,pa_pct_released,mi_pct_released,gap_released
+Dec 2016,2016-12-19,2016-12-17,514,41,10,363,24,1,8,6.6,1.9,0.3,1.6
+Mid 2017,2017-07-31,2017-08-31,517,100,58,363,91,4,19.3,25.1,11.2,1.1,10.1
+Aug 2021,2021-08-31,2021-08-08,521,466,261,363,258,142,89.4,71.1,50.1,39.1,11
+Mar 2024,2024-03-31,2024-03-06,520,497,296,364,,170,95.6,,56.9,46.7,10.2

@@ -1,0 +1,26 @@
+source_id,source,as_of,measure,count,is_exact,count_as_written,who_gave_the_number,what_it_includes
+S1,PublicSource,2016-12-19,total,514,TRUE,514,Pennsylvania Department of Corrections,"People on a Department of Corrections list who could be affected by the 2016 ruling. The article doesn't date the list, so this uses the date it gives for its other numbers."
+S1,PublicSource,2016-12-19,resentenced,41,TRUE,41,Not stated,
+S1,PublicSource,2016-12-19,pending,,,,,Not given. The article says the state has no timetable for the rest.
+S1,PublicSource,2016-12-19,died_before_release,,,,,Not given.
+S1,PublicSource,2016-12-19,released,10,TRUE,10,Not stated,Released after being resentenced.
+S2,"Associated Press, on CBS News Pittsburgh",2017-07-31,total,517,TRUE,517,Not stated,"The article gives no date for its numbers, so this uses the publication date."
+S2,"Associated Press, on CBS News Pittsburgh",2017-07-31,resentenced,100,FALSE,more than 100,Not stated,"A minimum, not an exact count."
+S2,"Associated Press, on CBS News Pittsburgh",2017-07-31,pending,,,,,Not given.
+S2,"Associated Press, on CBS News Pittsburgh",2017-07-31,died_before_release,,,,,Not given.
+S2,"Associated Press, on CBS News Pittsburgh",2017-07-31,released,58,TRUE,58,Not stated,
+S3,Howard Center and Capital News Service,2019-09-30,total,521,TRUE,521,Pennsylvania Department of Corrections,"People given mandatory life without parole for crimes committed before age 18. The page says September 2019, so this uses the last day of that month."
+S3,Howard Center and Capital News Service,2019-09-30,resentenced,441,TRUE,441,Pennsylvania Department of Corrections,"The page splits this into 210 released, 216 with non-life terms and 15 still serving life without parole."
+S3,Howard Center and Capital News Service,2019-09-30,pending,77,TRUE,77,Pennsylvania Department of Corrections,Still waiting for resentencing.
+S3,Howard Center and Capital News Service,2019-09-30,died_before_release,,,,,Not given.
+S3,Howard Center and Capital News Service,2019-09-30,released,210,TRUE,210,Pennsylvania Department of Corrections,Released since 2016. The page doesn't say whether this includes deaths before release.
+S4,"Pennsylvania Parole Board, 2024 page",2024-03-31,total,520,TRUE,520,Pennsylvania Parole Board,The page doesn't say who is counted.
+S4,"Pennsylvania Parole Board, 2024 page",2024-03-31,resentenced,497,TRUE,497,Pennsylvania Parole Board,Footnote 1: includes people who are appealing the new sentence.
+S4,"Pennsylvania Parole Board, 2024 page",2024-03-31,pending,16,TRUE,16,Pennsylvania Parole Board,
+S4,"Pennsylvania Parole Board, 2024 page",2024-03-31,died_before_release,7,TRUE,7,Pennsylvania Parole Board,
+S4,"Pennsylvania Parole Board, 2024 page",2024-03-31,released,303,TRUE,303,Pennsylvania Parole Board,Footnote 2: 296 people who were released plus 7 who died before release.
+S5,"Pennsylvania Parole Board, 2026 page",2026-03-31,total,523,TRUE,523,Pennsylvania Parole Board,The page doesn't say who is counted.
+S5,"Pennsylvania Parole Board, 2026 page",2026-03-31,resentenced,501,TRUE,501,Pennsylvania Parole Board,Footnote 1: includes people who are appealing the new sentence.
+S5,"Pennsylvania Parole Board, 2026 page",2026-03-31,pending,14,TRUE,14,Pennsylvania Parole Board,
+S5,"Pennsylvania Parole Board, 2026 page",2026-03-31,died_before_release,8,TRUE,8,Pennsylvania Parole Board,
+S5,"Pennsylvania Parole Board, 2026 page",2026-03-31,released,331,TRUE,331,Pennsylvania Parole Board,Footnote 2: 323 people who were released plus 8 who died before release.
